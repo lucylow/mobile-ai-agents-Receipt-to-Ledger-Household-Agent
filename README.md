@@ -15,6 +15,12 @@
 
 ---
 
+![](https://github.com/lucylow/mobile-ai-agents-Receipt-to-Ledger-Household-Agent/blob/main/342423.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Receipt-to-Ledger-Household-Agent/blob/main/4324.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Receipt-to-Ledger-Household-Agent/blob/main/43242.png?raw=true)
+
 ## 1. Project Overview
 
 Receipt-to-Ledger Household Agent is a mobile-first AI application designed to automate household financial administration.
